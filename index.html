@@ -1,6 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colorful Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff6b6b,#4ecdc4,#45b7d1);
+    min-height:100vh;
+}
+
+header{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    background:#222;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    color:white;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:3rem;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#ffeb3b;
+    color:#333;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#ff6b6b;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌈 My Colorful Website</h1>
+    <p>Beautiful HTML Landing Page</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to the Future</h2>
+    <p>Create amazing websites with HTML, CSS and JavaScript.</p>
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<div class="cards">
+    <div class="card">
+        <h3>🚀 Fast</h3>
+        <p>Lightning-fast performance and modern design.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎨 Creative</h3>
+        <p>Beautiful layouts with vibrant colors.</p>
+    </div>
+
+    <div class="card">
+        <h3>📱 Responsive</h3>
+        <p>Works perfectly on mobile, tablet, and desktop.</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 My Colorful Website | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home</title>
