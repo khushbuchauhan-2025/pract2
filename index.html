@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An overview of the application and its main areas.">
+  <title>Application Overview</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 1rem 2rem;
+      background: #fff;
+      border-bottom: 1px solid #e4e9f1;
+    }
+
+    nav {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      color: #2457d6;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav li a {
+      color: #46536b;
+      text-decoration: none;
+    }
+
+    nav li a:hover,
+    nav li a:focus-visible {
+      color: #2457d6;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 3.5rem 2rem;
+    }
+
+    .hero {
+      padding: 3rem;
+      border-radius: 20px;
+      background: linear-gradient(130deg, #173b99, #3478ed);
+      color: #fff;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      color: #c9dcff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 650px;
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.15;
+    }
+
+    .hero p:last-child {
+      max-width: 650px;
+      margin-bottom: 0;
+      color: #e4edff;
+      font-size: 1.1rem;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    h2 {
+      margin: 0 0 0.5rem;
+      font-size: 1.65rem;
+    }
+
+    .intro {
+      max-width: 720px;
+      margin-top: 0;
+      color: #58657b;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      padding: 1.5rem;
+      border: 1px solid #e4e9f1;
+      border-radius: 14px;
+      background: #fff;
+    }
+
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: #58657b;
+    }
+
+    .getting-started {
+      padding: 1.5rem;
+      border-left: 4px solid #3478ed;
+      border-radius: 0 12px 12px 0;
+      background: #eaf1ff;
+    }
+
+    .getting-started p {
+      margin: 0;
+      color: #394761;
+    }
+
+    footer {
+      padding: 1.5rem 2rem;
+      border-top: 1px solid #e4e9f1;
+      color: #69758a;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 1rem 1.25rem;
+      }
+
+      nav {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        gap: 0.75rem 1.25rem;
+      }
+
+      main {
+        padding: 2rem 1.25rem;
+      }
+
+      .hero {
+        padding: 2rem 1.5rem;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">Application Overview</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Key areas</a></li>
+        <li><a href="#getting-started">Getting started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">Welcome</p>
+      <h1 id="page-title">A clear starting point for your application</h1>
+      <p>
+        This index page introduces the application, highlights its main areas,
+        and helps visitors understand where to begin.
+      </p>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About this application</h2>
+      <p class="intro">
+        The home page is the first place users land. Use it to share the
+        application's purpose, surface useful information, and guide people to
+        the next step. Replace this introduction with details specific to your
+        application as it takes shape.
+      </p>
+    </section>
+
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Explore the main areas</h2>
+      <p class="intro">A quick overview of what visitors can expect to find.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Overview</h3>
+          <p>Find a short introduction to the application and its purpose.</p>
+        </article>
+        <article class="card">
+          <h3>Features</h3>
+          <p>Learn about the tools, services, or information available here.</p>
+        </article>
+        <article class="card">
+          <h3>Help and guidance</h3>
+          <p>Discover where to go for instructions, support, or common answers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="getting-started" aria-labelledby="getting-started-title">
+      <div class="getting-started">
+        <h2 id="getting-started-title">Getting started</h2>
+        <p>
+          Choose a section from the navigation above to learn more. Update these
+          links and descriptions to match the pages and features in your
+          application.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Application Overview · Welcome to the home page</small>
+  </footer>
+</body>
+</html>
